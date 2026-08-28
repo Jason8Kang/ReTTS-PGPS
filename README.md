@@ -200,6 +200,13 @@ trace finishes.
 sbatch slurm/pgps9k_single_trace_8gpu.sh
 ```
 
+## Acknowledgments
+
+We thank the authors of [GeoQA](https://github.com/chen-judge/GeoQA),
+[Geometry3K](https://github.com/mingliangzhang2018/PGPS), and
+[PGPS9K](https://github.com/mingliangzhang2018/PGPS) for creating and publicly
+releasing the original benchmarks on which MTS-All is based.
+
 ## Citation
 
 ```bibtex
