@@ -1,0 +1,4 @@
+program	Program	Please solve the problem using a symbolic program.
+pal	PAL	Please solve the problem using Python code.
+cot_program	COT-program	Please reason step by step, then solve the problem using a symbolic program.
+cot_pal	COT-PAL	Please reason step by step, then solve the problem using Python code.
