@@ -1,7 +1,8 @@
 # ReTTS-PGP
 
 This repository contains the reproduction code for the EMNLP 2026 paper
-*Reactivating Test-Time Scaling for Plane Geometry Problem Solving*.
+[*Reactivating Test-Time Scaling for Plane Geometry Problem Solving*](https://arxiv.org/abs/2608.30156)
+([PDF](https://arxiv.org/pdf/2608.30156)).
 
 ![ReTTS-PGP inference framework](assets/Inference_framework.png)
 
@@ -210,11 +211,14 @@ releasing the original benchmarks on which MTS-All is based.
 ## Citation
 
 ```bibtex
-@inproceedings{kang2026reactivating,
-  title     = {Reactivating Test-Time Scaling for Plane Geometry Problem Solving},
-  author    = {Kang, Xiaoqiang and Wu, Shengen and Ning, Maizhen and Jin, Xiaobo and Huang, Kaizhu and Yue, Yutao and Huang, Xiaowei and Wang, Qiufeng},
-  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
-  year      = {2026}
+@misc{kang2026reactivating,
+  title         = {Reactivating Test-Time Scaling for Plane Geometry Problem Solving},
+  author        = {Kang, Xiaoqiang and Wu, Shengen and Ning, Maizhen and Jin, Xiaobo and Huang, Kaizhu and Yue, Yutao and Huang, Xiaowei and Wang, Qiufeng},
+  year          = {2026},
+  eprint        = {2608.30156},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2608.30156}
 }
 ```
 
